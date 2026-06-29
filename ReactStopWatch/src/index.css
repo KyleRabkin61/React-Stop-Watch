@@ -1,0 +1,52 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 97vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(83, 83, 83);
+  padding: 50px;
+}
+
+.stop-watch {
+  width: 400px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgb(133, 133, 133);
+  gap: 10px;
+}
+
+.display {
+  background: darkgray;
+  width: 150px;
+  display: flex;
+  justify-content: center;
+  padding: 20px 50px;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  width: 60px;
+  height: 40px;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  font-weight: bold;
+}
+
+
