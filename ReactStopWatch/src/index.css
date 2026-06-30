@@ -49,4 +49,12 @@ button {
   font-weight: bold;
 }
 
+.not-active {
+  background: lime;
+}
+
+.active {
+  background: red;
+}
+
 

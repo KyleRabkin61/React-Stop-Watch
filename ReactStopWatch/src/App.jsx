@@ -33,7 +33,7 @@ function App() {
           </div>
           <div className="button-row">
             <button
-              className="start-timer"
+              className={isActive ? "start-timer active" : "start-timer not-active"}
               onClick={isActive ? stopTimer : startTimer}
             >
               {isActive ? "⏸" : "▶"}
